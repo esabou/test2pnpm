@@ -1,0 +1,12 @@
+{
+  "name": "suite-be",
+  "version": "0.0.1",
+  "description": "",
+  "author": "",
+  "private": true,
+  "license": "UNLICENSED",
+  "dependencies": {
+    "express-fileupload": "~1.1.9"
+  },
+  "pnpm": {}
+}
