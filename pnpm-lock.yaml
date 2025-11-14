@@ -9,40 +9,31 @@ importers:
   .:
     dependencies:
       express-fileupload:
-        specifier: ~1.1.9
-        version: 1.1.9
+        specifier: ~1.5.2
+        version: 1.5.2
 
 packages:
 
-  busboy@0.3.1:
-    resolution: {integrity: sha512-y7tTxhGKXcyBxRKAni+awqx8uqaJKrSFSNFSeRG5CsWNdmy2BIK+6VGWEW7TZnIO/533mtMEA4rOevQV815YJw==}
-    engines: {node: '>=4.5.0'}
+  busboy@1.6.0:
+    resolution: {integrity: sha512-8SFQbg/0hQ9xy3UNTB0YEnsNBbWfhf7RtnzpL7TkBiTBRfrQ9Fxcnz7VJsleJpyp6rVLvXiuORqjlHi5q+PYuA==}
+    engines: {node: '>=10.16.0'}
 
-  dicer@0.3.0:
-    resolution: {integrity: sha512-MdceRRWqltEG2dZqO769g27N/3PXfcKl04VhYnBlo2YhH7zPi88VebsjTKclaOyiuMaGU72hTfw3VkUitGcVCA==}
-    engines: {node: '>=4.5.0'}
+  express-fileupload@1.5.2:
+    resolution: {integrity: sha512-wxUJn2vTHvj/kZCVmc5/bJO15C7aSMyHeuXYY3geKpeKibaAoQGcEv5+sM6nHS2T7VF+QHS4hTWPiY2mKofEdg==}
+    engines: {node: '>=12.0.0'}
 
-  express-fileupload@1.1.9:
-    resolution: {integrity: sha512-f2w0aoe7lj3NeD8a4MXmYQsqir3Z66I08l9AKq04QbFUAjeZNmPwTlR5Lx2NGwSu/PslsAjGC38MWzo5tTjoBg==}
-    engines: {node: '>=8.0.0'}
-    deprecated: Please upgrade express-fileupload to version 1.1.10+ due to a security vulnerability with the parseNested option
-
-  streamsearch@0.1.2:
-    resolution: {integrity: sha512-jos8u++JKm0ARcSUTAZXOVC0mSox7Bhn6sBgty73P1f3JGf7yG2clTbBNHUdde/kdvP2FESam+vM6l8jBrNxHA==}
-    engines: {node: '>=0.8.0'}
+  streamsearch@1.1.0:
+    resolution: {integrity: sha512-Mcc5wHehp9aXz1ax6bZUyY5afg9u2rv5cqQI3mRrYkGC8rW2hM02jWuwjtL++LS5qinSyhj2QfLyNsuc+VsExg==}
+    engines: {node: '>=10.0.0'}
 
 snapshots:
 
-  busboy@0.3.1:
+  busboy@1.6.0:
     dependencies:
-      dicer: 0.3.0
+      streamsearch: 1.1.0
 
-  dicer@0.3.0:
+  express-fileupload@1.5.2:
     dependencies:
-      streamsearch: 0.1.2
+      busboy: 1.6.0
 
-  express-fileupload@1.1.9:
-    dependencies:
-      busboy: 0.3.1
-
-  streamsearch@0.1.2: {}
+  streamsearch@1.1.0: {}
